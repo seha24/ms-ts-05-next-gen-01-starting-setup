@@ -4,7 +4,7 @@
 //---------------------------------------------------------------------------------------------------
 //---------------------------------------- 59. let and const
 
-console.log('hi');
+console.log('hello');
 
 const userName = 'John';
 let age = 32;
@@ -21,3 +21,24 @@ function add1(a: number, b: number) {
 //---------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------
 //---------------------------------------- 60. Arrow Functions
+
+const add2 = (a: number, b: number) => {
+  let result2;
+  result2 = a + b;
+  return result2;
+};
+
+const add3 = (a: number, b: number) => a + b;
+
+console.log(add2(2, 5));
+console.log(add3(2, 15));
+
+const printOutput: (a: string | number) => void = (output) => console.log(output);
+
+const button = document.querySelector('button');
+
+if (button) {
+  button.addEventListener('click', (event) => {
+    console.log(event);
+  });
+}
