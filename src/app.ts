@@ -87,26 +87,44 @@
 //---------------------------------------------------------------------------------------------------
 //---------------------------------------- 63. Rest Parameters
 
-const add = (...numbers: number[]) => {
-  return numbers.reduce((curResult, curValue) => {
-    return curResult + curValue;
-  }, 0);
-};
+// const add = (...numbers: number[]) => {
+//   return numbers.reduce((curResult, curValue) => {
+//     return curResult + curValue;
+//   }, 0);
+// };
 
-const add2 = (...numbers: number[]) => {
-  return numbers.reduce((curResult, curValue) => {
-    return curResult + curValue;
-  }, 0);
-};
+// const add2 = (...numbers: number[]) => {
+//   return numbers.reduce((curResult, curValue) => {
+//     return curResult + curValue;
+//   }, 0);
+// };
 
-const addedNumbers = add(12, 3, 4, 56, 7, 8, 91, 1, 2, 2, 35, 4, 68, 2, 1, 4);
-console.log(addedNumbers);
+// const addedNumbers = add(12, 3, 4, 56, 7, 8, 91, 1, 2, 2, 35, 4, 68, 2, 1, 4);
+// console.log(addedNumbers);
 
-const addedNumbers2 = add2(12, 3, 4);
-console.log(addedNumbers2);
+// const addedNumbers2 = add2(12, 3, 4);
+// console.log(addedNumbers2);
 
 //---------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------
 //---------------------------------------- 64. Array & Object Destructuring
+
+const hobbies = ['cooking', 'sports', 'coding', 'swimming', 'reading'];
+
+const person = {
+  userName: 'John',
+  age: 40,
+};
+
+const [hobby1, hobby2, ...remaininghobbies] = hobbies;
+// let [hobby1, hobby2, ...remaininghobbies] = hobbies;
+console.log(hobbies, hobby1, hobby2);
+console.log(remaininghobbies);
+
+// const { userName, age } = person;
+// console.log(userName, age, person);
+
+const { userName: firstName, age } = person;
+console.log(firstName, age, person);
