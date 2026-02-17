@@ -54,3 +54,29 @@ const printOutput: (a: string | number) => void = (output) => console.log(output
 
 printOutput(add(5));
 printOutput(add(10, 10));
+
+//---------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------
+//---------------------------------------- 62. The Spread Operator ( )
+
+const hobbies = ['cooking', 'sports'];
+console.log(hobbies);
+console.log(hobbies[0]);
+
+const activeHobbies1 = ['hiking'];
+// activeHobbies.push(hobbies[0], hobbies[1]);
+activeHobbies1.push(...hobbies);
+
+const activeHobbies2 = ['hiking', ...hobbies];
+
+const person = {
+  name: 'John',
+  age: 36,
+};
+
+const copiedPerson = { ...person };
+
+console.log('Person:  ', person);
+console.log('copiedPerson:  ', copiedPerson);
